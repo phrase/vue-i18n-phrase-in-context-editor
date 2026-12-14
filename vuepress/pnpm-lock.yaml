@@ -750,8 +750,11 @@ packages:
     resolution: {integrity: sha512-VCNRiAt2P/bLo09rYt3DLe6xXUMlhJwrvU18Ddd/lYJgC7s8+wvhgYs+MTx4OiAXdu58drGwSBO9SPx7C6J82Q==}
     peerDependencies:
       '@babel/core': '*'
+      core-js: ^3
       vue: ^2 || ^3.0.0-0
     peerDependenciesMeta:
+      core-js:
+        optional: true
       vue:
         optional: true
 
@@ -1473,7 +1476,7 @@ packages:
       lodash: ^4.17.20
       marko: ^3.14.4
       mote: ^0.2.0
-      mustache: ^3.0.0
+      mustache: ^4.0.1
       nunjucks: ^3.2.2
       plates: ~0.4.11
       pug: ^3.0.0
@@ -1670,8 +1673,8 @@ packages:
   create-hmac@1.1.7:
     resolution: {integrity: sha512-MJG9liiZ+ogc4TzUwuvbER1JRdgvUFSB5+VR/g5h82fGaIRWMWddtKBHi7/sVhfjQZ6SehlyhvQYrcYkaUIpLg==}
 
-  cross-spawn@6.0.6:
-    resolution: {integrity: sha512-VqCUuhcd1iB+dsv8gxPttb5iZh/D0iubSP21g36KXdEuf6I5JiioesUVjpCdHV9MZRUfVFlvwtIUyPfxo5trtw==}
+  cross-spawn@6.0.10:
+    resolution: {integrity: sha512-mnRI2snHxN8nPvnqtsrVOngbIkcUnyary9aVcA7+tlvMDPRMo0Uo5zqrQl6AvuIdzlbiXGyOTvQ+meGTYaTi4A==}
     engines: {node: '>=4.8'}
 
   crypto-browserify@3.12.1:
@@ -6088,7 +6091,7 @@ snapshots:
       connect-history-api-fallback: 1.6.0
       copy-webpack-plugin: 5.1.2(webpack@4.47.0(supports-color@6.1.0))
       core-js: 3.45.1
-      cross-spawn: 6.0.6
+      cross-spawn: 6.0.10
       css-loader: 2.1.1(webpack@4.47.0(supports-color@6.1.0))
       esbuild: 0.14.7
       file-loader: 3.0.1(webpack@4.47.0(supports-color@6.1.0))
@@ -6206,7 +6209,7 @@ snapshots:
   '@vuepress/plugin-last-updated@1.9.10(debug@4.4.3(supports-color@6.1.0))':
     dependencies:
       '@vuepress/types': 1.9.10(debug@4.4.3(supports-color@6.1.0))
-      cross-spawn: 6.0.6
+      cross-spawn: 6.0.10
     transitivePeerDependencies:
       - debug
 
@@ -7138,7 +7141,7 @@ snapshots:
       safe-buffer: 5.2.1
       sha.js: 2.4.12
 
-  cross-spawn@6.0.6:
+  cross-spawn@6.0.10:
     dependencies:
       nice-try: 1.0.5
       path-key: 2.0.1
@@ -7764,7 +7767,7 @@ snapshots:
 
   execa@1.0.0:
     dependencies:
-      cross-spawn: 6.0.6
+      cross-spawn: 6.0.10
       get-stream: 4.1.0
       is-stream: 1.1.0
       npm-run-path: 2.0.2
